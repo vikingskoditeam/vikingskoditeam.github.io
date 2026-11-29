@@ -2945,22 +2945,29 @@ atualizados OBS: O criador desse Add-on não hospeda nenhum conteúdo apenas reo
       </assets>
     </extension>
   </addon>
-  <addon id="plugin.video.viking.tv.online" name="[COLORyellow]Viking [COLORgrey] TV [COLORgold]Online[/COLOR]" version="1.2.8" provider-name="[COLOR orange]@by_black_eagle[/COLOR]">
+  <addon id="plugin.video.viking.tv.online" name="[B][COLOR FFE8E8E8]VIKING[/COLOR] [COLOR FFE01A22]TV[/COLOR] [COLOR FFF5B719]ONLINE[/COLOR][/B]" version="3.1.7" provider-name="[COLOR orange]@by_black_eagle[/COLOR]">
+    <requires>
+      <import addon="xbmc.python" version="3.0.0"/>
+    </requires>
     <extension point="xbmc.python.pluginsource" library="default.py">
       <provides>video</provides>
     </extension>
+    <extension point="xbmc.service" library="service.py" start="login"/>
     <extension point="xbmc.addon.metadata">
       <summary lang="en">[COLOR maroon] Canais de Televisão, desportos e mais...[/COLOR] </summary>
-      <language>en</language>
+      <summary lang="pt_BR">[COLOR maroon] Canais de Televisão, desportos e mais...[/COLOR] </summary>
       <description lang="en">[COLOR grey]viking [COLORyellow]tv.online[COLORgold]é um addon da familia blackeagle.TODOS OS LINKS ESTÃO DISPONIVEIS NA INTERNET! (ESTE ADDON FEITO PRA O REPOSITORIO VIKINS/dregs1)[/COLOR]</description>
+      <description lang="pt_BR">[COLOR grey]viking [COLORyellow]tv.online[COLORgold]é um addon da familia blackeagle.TODOS OS LINKS ESTÃO DISPONIVEIS NA INTERNET! (ESTE ADDON FEITO PRA O REPOSITORIO VIKINS/dregs1)[/COLOR]</description>
+      <disclaimer lang="en_GB">Este addon não fornece nem hospeda conteúdo; os links são os mesmos disponíveis na internet.</disclaimer>
+      <disclaimer lang="pt_BR">Este addon não fornece nem hospeda conteúdo; os links são os mesmos disponíveis na internet.</disclaimer>
       <platform>all</platform>
+      <language>pt br en</language>
+      <license>GPL-2.0-or-later</license>
       <assets>
         <icon>icon.png</icon>
         <fanart>fanart.jpg</fanart>
-        <screenshot>resources/screenshots/1.jpg</screenshot>
-        <screenshot>resources/screenshots/2.jpg</screenshot>
-        <screenshot>resources/screenshots/3.jpg</screenshot>
       </assets>
+      <news>3.0.4 - Resolução VOD local, sessão HTTP isolada e validação inicial na mesma transferência. Range contínuo e Live preservados.</news>
     </extension>
   </addon>
   <addon id="plugin.video.visaolibertaria" name="[B]Visão Libertária[/B]" version="1.0.0" provider-name="zoreu">

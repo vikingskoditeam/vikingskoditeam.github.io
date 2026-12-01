@@ -2362,24 +2362,6 @@ v1.00.matrix.1
 	</news>
     </extension>
   </addon>
-  <addon id="plugin.video.VikingsPro" name="[B][COLOR yellow]  Vikings  [COLOR orange]Pro[/B][/COLOR]" version="1.40.0+matrix" provider-name="[B][COLOR gold]Vikings TEAM[/B][/COLOR]">
-    <requires>
-      <import addon="xbmc.python" version="3.0.0"/>
-      <import addon="script.module.requests"/>
-    </requires>
-    <extension point="xbmc.python.pluginsource" library="default.py">
-      <provides>video</provides>
-    </extension>
-    <extension point="xbmc.addon.metadata">
-      <summary lang="en_GB">Vikings Pro</summary>
-      <description lang="en_GB">IPTV de Qualidade, a preço acessivel, para as massas!</description>
-      <language>en de</language>
-      <platform>all</platform>
-      <assets>
-        <icon>icon.png</icon>
-      </assets>
-    </extension>
-  </addon>
   <addon id="plugin.video.apolludo" version="1.1.2" name="[COLOR gold]Apolludo [COLOR red] Flix [/COLOR]" provider-name="apolludo">
     <requires>
       <import addon="script.module.six"/>

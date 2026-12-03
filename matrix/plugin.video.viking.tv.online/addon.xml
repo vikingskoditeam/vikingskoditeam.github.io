@@ -1,10 +1,13 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="plugin.video.viking.tv.online" name="[B][COLOR FFE8E8E8]VIKING[/COLOR] [COLOR FFE01A22]TV[/COLOR] [COLOR FFF5B719]ONLINE[/COLOR][/B]" version="3.1.7" provider-name="[COLOR orange]@by_black_eagle[/COLOR]">
+<addon id="plugin.video.viking.tv.online" name="[B][COLOR FFE8E8E8]VIKING[/COLOR] [COLOR FFE01A22]TV[/COLOR] [COLOR FFF5B719]ONLINE[/COLOR][/B]" version="3.1.8" provider-name="[COLOR orange]@by_black_eagle[/COLOR]">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
   <extension point="xbmc.python.pluginsource" library="default.py">
     <provides>video</provides>
+  </extension>
+  <extension point="xbmc.python.script" library="launcher.py">
+    <provides>executable</provides>
   </extension>
   <extension point="xbmc.service" library="service.py" start="login"/>
   <extension point="xbmc.addon.metadata">
@@ -21,6 +24,6 @@
       <icon>icon.png</icon>
       <fanart>fanart.jpg</fanart>
     </assets>
-    <news>3.0.4 - Resolução VOD local, sessão HTTP isolada e validação inicial na mesma transferência. Range contínuo e Live preservados.</news>
+    <news>v2.3.1 - Android: cria antecipadamente o diretório de perfil do addon via Kodi VFS; IBO: inicia o foco na lista de categorias e só muda para a lista principal quando os itens estiverem carregados. Preserva TS/HLS/VOD e todas as funcionalidades. v2.2.9 - VOD local usa entrada FFmpeg nativa para evitar retries de leitura CurlFile/FileCache após STOP. Filmes e episódios permanecem finitos, com Range/seek e retomada. TS/HLS preservados. v2.2.8 - TS usa inputstream.ffmpeg nativo, como a entrada de HLS, mantendo tsproxy local. Evita CurlFile/FileCache e seus retries de leitura após STOP. Sem dependência ffmpegdirect; HLS/VOD preservados. v2.2.7 - TS: corrige falso STOP durante OpenInputStream; cancelamento GUI só é armado após envio de mídia e atividade estável. HLS/VOD preservados. v2.2.6 - STOP limitado ao TS: monitoramento por condições GUI sem getPlayingFile no watchdog, envio de dados cancelável e um único monitor do cliente. HLS/VOD preservados. v2.2.5 - Correção limitada ao STOP de TS/VOD: cancelamento no interpretador dono da requisição, fechamento dos sockets cliente/origem e cobertura de Range. HLS preservado sem alterações. v2.2.4 - TS/HLS/VOD: HEAD local sem upstream; interface IBO e autoplay usam resolve_proxy via plugin://, sem credenciais na URL do plugin, com MIME, retomada e proteção por geração na troca de canal. v2.2.1 - Nome do canal na reprodução: ao abrir canais ao vivo pelo tsproxy.py (TS) ou pelo hlsproxy.py (HLS m3u8), o nome exibido passa a ser "CANAL - @by_black_eagle_viking_tv_online" (tag em dourado), igual ao f4mTester. v2.2.0 - Botão FORMATO de volta à tela inicial: os canais ao vivo abrem pelo formato escolhido — TS (PADRÃO) com o proxy local próprio tsproxy.py, HLS m3u8 com o proxy local próprio hlsproxy.py, ou f4mTester (canais em HLS, como no original). A escolha aparece no botão, vale para a interface IBO e para o modo lista e fica salva em Ajustes > Reprodução; se o proxy local escolhido não estiver disponível, o canal abre pelo f4mTester para nunca deixar de tocar. v2.1.4 - Séries: episódios duplicados deixam de aparecer e passa a tocar o link que funciona. v2.1.2 - Correção definitiva do f4mTester: detecção tripla (condições do Kodi + probe xbmcaddon.Addon + varredura da pasta de addons do Kodi, cobrindo qualquer grafia/fork e o caso de addon instalado mas desabilitado no Kodi 22) e o canal é SEMPRE lançado com RunPlugin — nunca mais bloqueado por aviso de instalação. v2.1.1 - Correção: canais ao vivo pediam para instalar o f4mTester mesmo com ele instalado. O id do f4mTester agora é detectado no Kodi automaticamente (existem duas grafias em circulação: plugin.video.f4mtester e plugin.video.f4mTester) e a URL plugin:// usa exatamente a grafia instalada. v2.1.0 - Credenciais e link remoto saíram das configurações: agora são fixas no default.py do addon (CRED_URL), como no VIKING TV original. Filmes e séries reproduzem sempre pelo vodproxy.</news>
   </extension>
 </addon>
